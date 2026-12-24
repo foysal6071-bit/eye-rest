@@ -23,5 +23,5 @@ jobs:
           cp app/build/outputs/apk/release/*.apk ../EyeRest-1.0.apk
       - uses: softprops/action-gh-release@v2
         with:
-          tag_name: v3.0
+          tag_name: v4.0
           files: EyeRest-1.0.apk
